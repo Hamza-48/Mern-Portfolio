@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Switch Example</title>
+</head>
+<body>
+  <!-- Input field -->
+  <input type="text" id="myInput" placeholder="Type red, blue, or green">
+
+  <!-- Button -->
+  <button onclick="handleClick(event)">Submit</button>
+
+  <!-- Paragraph -->
+  <p id="output"></p>
+
+  <script>
+    function handleClick(event) {
+      event.preventDefault(); // avoid default button behavior
+
+      // Get the input value
+      const inputValue = document.getElementById("myInput").value.toLowerCase();
+
+      let message;
+
+      // Switch statement to check value
+      switch (inputValue) {
+        case "red":
+          message = "You chose RED 🔴";
+          break;
+
+        case "blue":
+          message = "You chose BLUE 🔵";
+          break;
+
+        case "green":
+          message = "You chose GREEN 🟢";
+          break;
+
+        default:
+          message = "Unknown color ❓ Please type red, blue, or green.";
+      }
+
+      // Update <p> content
+      document.getElementById("output").textContent = message;
+    }
+  </script>
+</body>
+</html>

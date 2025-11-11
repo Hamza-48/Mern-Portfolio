@@ -1,0 +1,36 @@
+/* #Edu{
+    color: rgb(28, 214, 99);
+    background-color: rgb(236, 17, 17);
+    
+}
+#Edu p{
+    border: 1px solid black;
+}
+#Edu form{
+    color: rgb(23, 24, 24);
+    align-self: flex-start;
+    border: 10px rgb(9, 0, 9)
+}
+ ol li{
+    text-indent: 20px- 20px rgb(15, 15, 15)  ;
+    text-shadow: 2px 5px rgb(7, 7, 7);
+}
+#yt:hover{
+    font-size: 100px;
+}
+#fb:active{
+    color: rgb(227, 7, 7);
+}
+#insta:visited{
+    color: #fbec1f;
+} */
+
+.order .truck {
+    width: 60px;
+    height: 41px;
+    left: 100%;
+    z-index: 1;
+    top: 11px;
+    position: absolute;
+    transform: translateX(24px);
+}
